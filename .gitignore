@@ -1,0 +1,4 @@
+# Datos: el dataset se descarga de Kaggle y los CSV los genera el ETL
+data/*.csv
+data/output/
+__pycache__/
